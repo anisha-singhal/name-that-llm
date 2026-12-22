@@ -55,7 +55,8 @@ def tfidf_proba(tr_text, tr_y, te_text):
     assert list(m.classes_) == list(range(len(LABELS)))
     return m.predict_proba(B)"""),
 ("markdown", "## Model B: DeBERTa-v3-base fine-tuned for 18-way classification"),
-("code", """MAX_LEN, BS, EPOCHS, LR, SEED = 384, 16, 5, 3e-5, 42
+("code", """MAX_LEN, BS, EPOCHS, LR, SEED = 384, 16, 6, 2e-5, 42
+STUCK_LOSS = 2.6  # ln(18) = 2.89: a run whose last-epoch loss stays above this never learned
 tok = AutoTokenizer.from_pretrained(MODEL_DIR)
 lens = [len(tok(t)['input_ids']) for t in X[:500]]
 print('tokens per passage (first 500): max', max(lens), 'p95', int(np.percentile(lens, 95)))
@@ -69,7 +70,16 @@ def batches(texts, labels=None, shuffle=False):
     return DataLoader(idx, batch_size=BS if labels is not None else 64, shuffle=shuffle, collate_fn=collate)
 
 def deberta_proba(tr_text, tr_y, te_text):
-    random.seed(SEED); np.random.seed(SEED); torch.manual_seed(SEED)
+    # A failed fine-tune (loss stuck near ln 18) is retried with a new seed, up to 3 attempts.
+    for attempt in range(3):
+        out, last_loss = deberta_once(tr_text, tr_y, te_text, SEED + attempt)
+        if last_loss < STUCK_LOSS:
+            return out
+        print(f'  attempt {attempt}: last-epoch loss {last_loss:.3f} >= {STUCK_LOSS}, retrying with a new seed', flush=True)
+    return out
+
+def deberta_once(tr_text, tr_y, te_text, seed):
+    random.seed(seed); np.random.seed(seed); torch.manual_seed(seed)
     model = AutoModelForSequenceClassification.from_pretrained(MODEL_DIR, num_labels=len(LABELS), torch_dtype=torch.float32).to(DEVICE)  # the Kaggle copy is stored in fp16
     opt = torch.optim.AdamW(model.parameters(), lr=LR, weight_decay=0.01)
     dl = batches(list(tr_text), list(tr_y), shuffle=True)
@@ -93,7 +103,7 @@ def deberta_proba(tr_text, tr_y, te_text):
             with torch.autocast('cuda', dtype=torch.float16):
                 out.append(torch.softmax(model(**b).logits.float(), -1).cpu().numpy())
     del model; torch.cuda.empty_cache()
-    return np.concatenate(out)"""),
+    return np.concatenate(out), tot / len(dl)"""),
 ("markdown", "## Cross-validation: out-of-fold probabilities for both models (same folds)"),
 ("code", """if not SCORING:
     oof_t = np.zeros((len(X), len(LABELS))); oof_d = np.zeros((len(X), len(LABELS)))
@@ -111,7 +121,7 @@ def deberta_proba(tr_text, tr_y, te_text):
     W = float(blend.loc[blend.cv_balanced_acc.idxmax(), 'deberta_weight'])
     print('chosen DeBERTa weight:', W)
 else:
-    W = 0.7  # shortcut: hard-coded from the CV run of this notebook version; rerun CV when the model changes"""),
+    W = 0.6  # chosen by the out-of-fold blend table above (version 3 run); rerun CV when the model changes"""),
 ("markdown", "## Error analysis of the blend (out-of-fold)"),
 ("code", """if not SCORING:
     pred = np.array(LABELS)[(W * oof_d + (1 - W) * oof_t).argmax(1)]
@@ -131,9 +141,45 @@ else:
     for b in bins.cat.categories:
         mk = (bins == b).values
         print(f'length {b:>8} words: n={mk.sum():4d}  balanced acc {balanced_accuracy_score(y[mk], pred[mk]):.4f}')"""),
-("markdown", "## Final fit on all 2,699 passages and prediction"),
+("markdown", """## Post-processing: one model per prompt
+
+In `train.csv` every prompt was answered once by each of the 18 models. If test passages can be grouped by prompt, the passages in one group should get *different* labels. Two steps:
+
+1. **Group by topic.** TF-IDF on lowercase content words (English stop words removed, so style does not drive the grouping), cosine distance, average-linkage agglomerative clustering with distance threshold 0.92. No labels are used, so this is allowed on the test set.
+2. **Assign labels per group** with the Hungarian algorithm on `-log p` (scipy `linear_sum_assignment`), so each model is used at most once per group. A group with more than 18 passages lets each model be used `ceil(n/18)` times.
+
+Checked on the out-of-fold probabilities below: with the true `prompt_id` groups (upper bound) and with the recovered topic groups (what the test set gets)."""),
+("code", """from scipy.optimize import linear_sum_assignment
+from sklearn.cluster import AgglomerativeClustering
+from sklearn.metrics import adjusted_rand_score
+THR = 0.92
+def topic_groups(texts, thr=THR):
+    T = TfidfVectorizer(lowercase=True, stop_words='english', sublinear_tf=True).fit_transform(texts)
+    D = np.clip(1 - (T @ T.T).toarray(), 0, None)  # rows are L2-normalised, so this is cosine distance
+    return AgglomerativeClustering(n_clusters=None, distance_threshold=thr, metric='precomputed', linkage='average').fit_predict(D)
+def assign(P, groups):
+    pred = P.argmax(1).copy(); K = P.shape[1]
+    for gid in np.unique(groups):
+        idx = np.where(groups == gid)[0]
+        reps = int(np.ceil(len(idx) / K))
+        cost = np.tile(-np.log(P[idx] + 1e-9), reps)  # each model allowed `reps` times
+        r, c = linear_sum_assignment(cost)
+        pred[idx[r]] = c % K
+    return pred
+if not SCORING:
+    Pb = W * oof_d + (1 - W) * oof_t
+    grp = topic_groups(X)
+    sizes = np.bincount(grp)
+    print(f'topic groups: {len(sizes)} (true prompts: {len(set(g))}), adjusted Rand index vs prompt_id: {adjusted_rand_score(g, grp):.3f}, largest group: {sizes.max()}')
+    print('blend, argmax                       :', round(balanced_accuracy_score(yi, Pb.argmax(1)), 4))
+    print('blend + assignment, true prompt_id  :', round(balanced_accuracy_score(yi, assign(Pb, g)), 4))
+    print('blend + assignment, topic groups    :', round(balanced_accuracy_score(yi, assign(Pb, grp)), 4))
+    print('TF-IDF only + assignment, topic grps:', round(balanced_accuracy_score(yi, assign(oof_t, grp)), 4))"""),
+("markdown", "## Final fit on all 2,699 passages, prediction, then one-model-per-prompt assignment"),
 ("code", """p = W * deberta_proba(X, yi, test.text.values) + (1 - W) * tfidf_proba(X, yi, test.text.values)
-sub = pd.DataFrame({'id': test['id'], 'model': np.array(LABELS)[p.argmax(1)]})
+test_groups = topic_groups(test.text.values) if len(test) > 1 else np.zeros(len(test), dtype=int)
+print('test passages', len(test), 'topic groups', len(np.unique(test_groups)))
+sub = pd.DataFrame({'id': test['id'], 'model': np.array(LABELS)[assign(p, test_groups)]})
 assert sub.id.is_unique and sub.model.notna().all() and len(sub) == len(test) and sub.model.isin(LABELS).all()
 sub.to_parquet('submission.parquet', index=False)
 sub.head()"""),

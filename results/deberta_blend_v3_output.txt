@@ -1,0 +1,95 @@
+/kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base cuda Tesla T4 scoring run: False
+tokens per passage (first 500): max 316 p95 274
+  epoch 0: loss 2.8289 (62s)
+  epoch 1: loss 2.3369 (63s)
+  epoch 2: loss 2.0556 (65s)
+  epoch 3: loss 1.8670 (65s)
+  epoch 4: loss 1.7691 (65s)
+fold 0: tfidf 0.3556  deberta 0.2630  (457s)
+  epoch 0: loss 2.8242 (66s)
+  epoch 1: loss 2.4585 (64s)
+  epoch 2: loss 2.2401 (65s)
+  epoch 3: loss 1.9223 (64s)
+  epoch 4: loss 1.7721 (65s)
+fold 1: tfidf 0.3278  deberta 0.2167  (450s)
+  epoch 0: loss 2.8759 (65s)
+  epoch 1: loss 2.5352 (65s)
+  epoch 2: loss 2.3216 (65s)
+  epoch 3: loss 2.1961 (65s)
+  epoch 4: loss 2.1051 (65s)
+fold 2: tfidf 0.3667  deberta 0.2037  (453s)
+  epoch 0: loss 2.8704 (66s)
+  epoch 1: loss 2.4700 (65s)
+  epoch 2: loss 2.2293 (64s)
+  epoch 3: loss 2.0457 (64s)
+  epoch 4: loss 1.9084 (65s)
+fold 3: tfidf 0.3611  deberta 0.2556  (445s)
+  epoch 0: loss 2.8496 (66s)
+  epoch 1: loss 2.4383 (65s)
+  epoch 2: loss 2.1653 (64s)
+  epoch 3: loss 1.9702 (65s)
+  epoch 4: loss 1.8745 (65s)
+fold 4: tfidf 0.3466  deberta 0.2259  (444s)
+ deberta_weight  cv_balanced_acc
+            0.0           0.3515
+            0.1           0.3541
+            0.2           0.3593
+            0.3           0.3619
+            0.4           0.3619
+            0.5           0.3619
+            0.6           0.3656
+            0.7           0.3552
+            0.8           0.3382
+            0.9           0.3019
+            1.0           0.2330
+chosen DeBERTa weight: 0.6
+blend CV balanced accuracy: 0.3656
+                        precision    recall  f1-score   support
+
+        claude-fable-5      0.259     0.101     0.145       149
+       claude-opus-4-6      0.333     0.680     0.447       150
+       claude-opus-4-8      0.368     0.260     0.305       150
+         claude-opus-5      0.460     0.573     0.510       150
+       claude-sonnet-5      0.343     0.320     0.331       150
+gemini-3.1-pro-preview      0.550     0.773     0.643       150
+      gemini-3.6-flash      0.453     0.413     0.432       150
+      gemini-3.7-flash      0.348     0.367     0.357       150
+      gemini-3.8-flash      0.315     0.313     0.314       150
+               glm-5.3      0.183     0.127     0.150       150
+         glm-5.3-flash      0.227     0.193     0.209       150
+               gpt-5.5      0.376     0.413     0.394       150
+          gpt-5.6-luna      0.302     0.233     0.263       150
+           gpt-5.6-sol      0.240     0.153     0.187       150
+         gpt-5.6-terra      0.333     0.187     0.239       150
+           gpt-6-astra      0.452     0.593     0.513       150
+               kimi-k3      0.360     0.267     0.307       150
+           qwen3.8-max      0.374     0.613     0.465       150
+
+              accuracy                          0.366      2699
+             macro avg      0.349     0.366     0.345      2699
+          weighted avg      0.349     0.366     0.345      2699
+
+lab-level balanced accuracy (6 labs): 0.603
+share of errors inside the right lab: 0.5269
+Most frequent confusions (true -> predicted):
+          gemini-3.8-flash -> gemini-3.7-flash         47
+          gemini-3.7-flash -> gemini-3.8-flash         45
+           claude-sonnet-5 -> claude-opus-4-6          44
+           claude-opus-4-8 -> claude-opus-4-6          40
+          gemini-3.6-flash -> gemini-3.1-pro-preview   34
+               gpt-5.6-sol -> qwen3.8-max              32
+                   glm-5.3 -> claude-opus-5            31
+          gemini-3.6-flash -> gemini-3.7-flash         30
+            claude-fable-5 -> claude-opus-4-6          29
+            claude-fable-5 -> glm-5.3-flash            27
+          gemini-3.8-flash -> gemini-3.6-flash         27
+             glm-5.3-flash -> glm-5.3                  27
+length     <=80 words: n=1019  balanced acc 0.3209
+length   81-120 words: n= 598  balanced acc 0.3416
+length  121-180 words: n= 619  balanced acc 0.3930
+length     >180 words: n= 463  balanced acc 0.4219
+  epoch 0: loss 2.7927 (81s)
+  epoch 1: loss 2.2726 (81s)
+  epoch 2: loss 1.9350 (81s)
+  epoch 3: loss 1.7357 (81s)
+  epoch 4: loss 1.6296 (81s)

@@ -1,0 +1,426 @@
+[{"stream_name":"stderr","time":11.155171263,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":11.155216556,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":12.601933909,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.60196545,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.601971,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.601975319,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.36766226,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.367697215,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.367700677,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.367703185,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":65.611288093,"data":"/kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base cuda Tesla T4 scoring run: False\n"}
+,{"stream_name":"stderr","time":66.674551772,"data":"[transformers] The tokenizer you are loading from '/kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.\n"}
+,{"stream_name":"stderr","time":66.674582464,"data":"\n"}
+,{"stream_name":"stderr","time":66.674586606,"data":"[transformers] The tokenizer you are loading from '/kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.\n"}
+,{"stream_name":"stdout","time":66.964574574,"data":"tokens per passage (first 500): max 316 p95 274\n"}
+,{"stream_name":"stderr","time":184.580320121,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":184.5803624,"data":"\n"}
+,{"stream_name":"stderr","time":184.580368182,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":204.128586244,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":204.128623431,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":204.128627352,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":204.128630402,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128644377,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128646958,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128649131,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128651292,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128653532,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128655701,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128657857,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128660091,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128662269,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128664508,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128666662,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":204.128668816,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":204.128671041,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":204.12867319,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":204.128675457,"data":"\n"}
+,{"stream_name":"stderr","time":204.128677564,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":204.128679762,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":204.128682541,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":204.128685083,"data":"\n"}
+,{"stream_name":"stderr","time":204.128687274,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":204.128689799,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":204.128691995,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":204.128694266,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.12869643,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128698592,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128700825,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128702995,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128705162,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128707413,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.12871081,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128713049,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128715242,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128720357,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":204.128722624,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":204.128724779,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":204.128726928,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":204.128729067,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":204.128731201,"data":"\n"}
+,{"stream_name":"stderr","time":204.128733417,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":204.128735536,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":204.128737853,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":204.767245676,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":204.767277551,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":204.767283869,"data":"\n"}
+,{"stream_name":"stderr","time":204.767290701,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":204.767293548,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stdout","time":264.706770911,"data":"  epoch 0: loss 2.8233 (60s)\n"}
+,{"stream_name":"stdout","time":323.195383098,"data":"  epoch 1: loss 2.3890 (58s)\n"}
+,{"stream_name":"stdout","time":382.225725672,"data":"  epoch 2: loss 2.1716 (59s)\n"}
+,{"stream_name":"stdout","time":441.195553471,"data":"  epoch 3: loss 2.0056 (59s)\n"}
+,{"stream_name":"stdout","time":500.07793631,"data":"  epoch 4: loss 1.9053 (59s)\n"}
+,{"stream_name":"stdout","time":505.133341354,"data":"fold 0: tfidf 0.3556  deberta 0.2296  (438s)\n"}
+,{"stream_name":"stderr","time":627.840854396,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":627.840918369,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":627.840924787,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":627.840929119,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.840935177,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.840942757,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.840945729,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.840948569,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.840951344,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.840954211,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.840957077,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.840959859,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.840972093,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.840975205,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.840990368,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":627.840994277,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":627.840998015,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":627.841001344,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":627.841005343,"data":"\n"}
+,{"stream_name":"stderr","time":627.84100894,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":627.841012372,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":627.841015923,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":627.841019814,"data":"\n"}
+,{"stream_name":"stderr","time":627.841023052,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":627.841026807,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":627.841030019,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":627.841033284,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.841036494,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.841039743,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.841042945,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.841046215,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.841049418,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.841054434,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.841062792,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.841065056,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.841067219,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.841069413,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":627.841071733,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":627.841086084,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":627.841090047,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":627.841093854,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":627.841097594,"data":"\n"}
+,{"stream_name":"stderr","time":627.841101185,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":627.841104898,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":627.841112383,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":628.247129544,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":628.247166072,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":628.247169665,"data":"\n"}
+,{"stream_name":"stderr","time":628.247172131,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":628.24717495,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stdout","time":687.64759113,"data":"  epoch 0: loss 2.8275 (60s)\n"}
+,{"stream_name":"stdout","time":745.996069587,"data":"  epoch 1: loss 2.4303 (58s)\n"}
+,{"stream_name":"stdout","time":805.177918386,"data":"  epoch 2: loss 2.0927 (59s)\n"}
+,{"stream_name":"stdout","time":864.031389593,"data":"  epoch 3: loss 1.7692 (59s)\n"}
+,{"stream_name":"stdout","time":922.661108913,"data":"  epoch 4: loss 1.6202 (59s)\n"}
+,{"stream_name":"stdout","time":927.90355399,"data":"fold 1: tfidf 0.3278  deberta 0.2444  (423s)\n"}
+,{"stream_name":"stderr","time":1054.892333833,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":1054.892384264,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":1054.892403939,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":1054.892409468,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.89241472,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892419415,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892424091,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.89242895,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892433169,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892437242,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892441335,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892445416,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.89244956,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892458625,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892493994,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":1054.892500041,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1054.892504393,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":1054.892508575,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1054.892512732,"data":"\n"}
+,{"stream_name":"stderr","time":1054.892531143,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1054.892534797,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1054.892538339,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":1054.892541859,"data":"\n"}
+,{"stream_name":"stderr","time":1054.892545092,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":1054.892555127,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":1054.892557639,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":1054.892559932,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892562096,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892564267,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892567387,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892582529,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.89258642,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892590267,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.89259646,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.89260046,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892603717,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.892607006,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1054.89261016,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":1054.892613477,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1054.892616717,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":1054.89262004,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1054.892623235,"data":"\n"}
+,{"stream_name":"stderr","time":1054.892626375,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1054.892629439,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1054.892632927,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":1055.299188994,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":1055.299231485,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":1055.29923733,"data":"\n"}
+,{"stream_name":"stderr","time":1055.299241653,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":1055.299264737,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stdout","time":1113.742229732,"data":"  epoch 0: loss 2.8982 (59s)\n"}
+,{"stream_name":"stdout","time":1172.151664818,"data":"  epoch 1: loss 2.9000 (58s)\n"}
+,{"stream_name":"stdout","time":1231.094514107,"data":"  epoch 2: loss 2.8927 (59s)\n"}
+,{"stream_name":"stdout","time":1289.451459774,"data":"  epoch 3: loss 2.8928 (58s)\n"}
+,{"stream_name":"stdout","time":1347.872180366,"data":"  epoch 4: loss 2.8929 (58s)\n"}
+,{"stream_name":"stdout","time":1352.841785407,"data":"fold 2: tfidf 0.3667  deberta 0.0556  (425s)\n"}
+,{"stream_name":"stderr","time":1472.459081026,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":1472.459138685,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":1472.459145676,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":1472.45915099,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.45915569,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459159926,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459164131,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459168321,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459172478,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459178519,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459186245,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459189091,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459191963,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.45919476,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459197553,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":1472.459200338,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1472.459203205,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":1472.459205993,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1472.459208822,"data":"\n"}
+,{"stream_name":"stderr","time":1472.45921158,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1472.459214523,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1472.45921847,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":1472.459240449,"data":"\n"}
+,{"stream_name":"stderr","time":1472.459245023,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":1472.459250017,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":1472.459266452,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":1472.459270086,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459273309,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459276561,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459279819,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459282999,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459286218,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459289438,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459294046,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459297311,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459302192,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459309034,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1472.459311324,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":1472.459313589,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1472.459315722,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":1472.459317866,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1472.459320659,"data":"\n"}
+,{"stream_name":"stderr","time":1472.459334474,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1472.459338449,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1472.459342796,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":1472.863434513,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":1472.863487844,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":1472.863495495,"data":"\n"}
+,{"stream_name":"stderr","time":1472.863498999,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":1472.863502636,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stdout","time":1532.264118241,"data":"  epoch 0: loss 2.8571 (60s)\n"}
+,{"stream_name":"stdout","time":1591.057413964,"data":"  epoch 1: loss 2.3775 (59s)\n"}
+,{"stream_name":"stdout","time":1649.820856485,"data":"  epoch 2: loss 2.0267 (59s)\n"}
+,{"stream_name":"stdout","time":1708.615364931,"data":"  epoch 3: loss 1.8346 (59s)\n"}
+,{"stream_name":"stdout","time":1767.669163782,"data":"  epoch 4: loss 1.7517 (59s)\n"}
+,{"stream_name":"stdout","time":1772.717984525,"data":"fold 3: tfidf 0.3611  deberta 0.2593  (420s)\n"}
+,{"stream_name":"stderr","time":1890.084837587,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":1890.084898378,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":1890.084903818,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":1890.084907418,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.084910902,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.084914371,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.084917647,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.084927088,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.08493015,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.084932592,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.084934956,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.084937249,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.084939551,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.084941919,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.0849442,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":1890.084946492,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1890.084949821,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":1890.084970432,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1890.084974686,"data":"\n"}
+,{"stream_name":"stderr","time":1890.084978542,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1890.084982431,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1890.084987423,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":1890.084991523,"data":"\n"}
+,{"stream_name":"stderr","time":1890.084994885,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":1890.084998918,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":1890.085002409,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":1890.085005889,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.085009345,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.085012913,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.085016344,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.085019823,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.085023308,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.085026723,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.085042052,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.085045111,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.085047439,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.085049717,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1890.085051985,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":1890.085055147,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1890.085071679,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":1890.08507589,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1890.085079902,"data":"\n"}
+,{"stream_name":"stderr","time":1890.085083414,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1890.085087757,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1890.085091569,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":1890.28728027,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":1890.287313643,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":1890.287317578,"data":"\n"}
+,{"stream_name":"stderr","time":1890.287320842,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":1890.287324474,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stdout","time":1949.569962123,"data":"  epoch 0: loss 2.8396 (59s)\n"}
+,{"stream_name":"stdout","time":2008.767824465,"data":"  epoch 1: loss 2.4287 (59s)\n"}
+,{"stream_name":"stdout","time":2067.506668712,"data":"  epoch 2: loss 2.1760 (59s)\n"}
+,{"stream_name":"stdout","time":2126.358781234,"data":"  epoch 3: loss 1.9756 (59s)\n"}
+,{"stream_name":"stdout","time":2185.435541588,"data":"  epoch 4: loss 1.8693 (59s)\n"}
+,{"stream_name":"stdout","time":2190.369606076,"data":"fold 4: tfidf 0.3466  deberta 0.2315  (418s)\n"}
+,{"stream_name":"stdout","time":2190.406302694,"data":" deberta_weight  cv_balanced_acc\n"}
+,{"stream_name":"stdout","time":2190.406332164,"data":"            0.0           0.3515\n"}
+,{"stream_name":"stdout","time":2190.406337807,"data":"            0.1           0.3537\n"}
+,{"stream_name":"stdout","time":2190.406342123,"data":"            0.2           0.3571\n"}
+,{"stream_name":"stdout","time":2190.406346393,"data":"            0.3           0.3578\n"}
+,{"stream_name":"stdout","time":2190.406350424,"data":"            0.4           0.3630\n"}
+,{"stream_name":"stdout","time":2190.406355308,"data":"            0.5           0.3608\n"}
+,{"stream_name":"stdout","time":2190.406360237,"data":"            0.6           0.3660\n"}
+,{"stream_name":"stdout","time":2190.406364368,"data":"            0.7           0.3534\n"}
+,{"stream_name":"stdout","time":2190.406368738,"data":"            0.8           0.3404\n"}
+,{"stream_name":"stdout","time":2190.406373723,"data":"            0.9           0.3130\n"}
+,{"stream_name":"stdout","time":2190.406390811,"data":"            1.0           0.2041\n"}
+,{"stream_name":"stdout","time":2190.406394544,"data":"chosen DeBERTa weight: 0.6\n"}
+,{"stream_name":"stdout","time":2190.771586035,"data":"blend CV balanced accuracy: 0.366\n"}
+,{"stream_name":"stdout","time":2190.771627729,"data":"                        precision    recall  f1-score   support\n"}
+,{"stream_name":"stdout","time":2190.771632864,"data":"\n"}
+,{"stream_name":"stdout","time":2190.771636815,"data":"        claude-fable-5      0.224     0.087     0.126       149\n"}
+,{"stream_name":"stdout","time":2190.771640578,"data":"       claude-opus-4-6      0.331     0.627     0.433       150\n"}
+,{"stream_name":"stdout","time":2190.771644179,"data":"       claude-opus-4-8      0.397     0.307     0.346       150\n"}
+,{"stream_name":"stdout","time":2190.771647811,"data":"         claude-opus-5      0.455     0.613     0.523       150\n"}
+,{"stream_name":"stdout","time":2190.77165155,"data":"       claude-sonnet-5      0.356     0.353     0.355       150\n"}
+,{"stream_name":"stdout","time":2190.771655078,"data":"gemini-3.1-pro-preview      0.550     0.773     0.643       150\n"}
+,{"stream_name":"stdout","time":2190.771658607,"data":"      gemini-3.6-flash      0.481     0.427     0.452       150\n"}
+,{"stream_name":"stdout","time":2190.771662375,"data":"      gemini-3.7-flash      0.344     0.373     0.358       150\n"}
+,{"stream_name":"stdout","time":2190.771665892,"data":"      gemini-3.8-flash      0.311     0.307     0.309       150\n"}
+,{"stream_name":"stdout","time":2190.771669503,"data":"               glm-5.3      0.188     0.140     0.160       150\n"}
+,{"stream_name":"stdout","time":2190.7716737,"data":"         glm-5.3-flash      0.248     0.187     0.213       150\n"}
+,{"stream_name":"stdout","time":2190.77167795,"data":"               gpt-5.5      0.367     0.367     0.367       150\n"}
+,{"stream_name":"stdout","time":2190.771681754,"data":"          gpt-5.6-luna      0.312     0.227     0.263       150\n"}
+,{"stream_name":"stdout","time":2190.771685648,"data":"           gpt-5.6-sol      0.185     0.113     0.140       150\n"}
+,{"stream_name":"stdout","time":2190.771689354,"data":"         gpt-5.6-terra      0.348     0.207     0.259       150\n"}
+,{"stream_name":"stdout","time":2190.77169323,"data":"           gpt-6-astra      0.449     0.620     0.521       150\n"}
+,{"stream_name":"stdout","time":2190.771697112,"data":"               kimi-k3      0.382     0.280     0.323       150\n"}
+,{"stream_name":"stdout","time":2190.771701029,"data":"           qwen3.8-max      0.344     0.580     0.432       150\n"}
+,{"stream_name":"stdout","time":2190.771704972,"data":"\n"}
+,{"stream_name":"stdout","time":2190.771708785,"data":"              accuracy                          0.366      2699\n"}
+,{"stream_name":"stdout","time":2190.771712709,"data":"             macro avg      0.348     0.366     0.346      2699\n"}
+,{"stream_name":"stdout","time":2190.771716698,"data":"          weighted avg      0.348     0.366     0.346      2699\n"}
+,{"stream_name":"stdout","time":2190.771720594,"data":"\n"}
+,{"stream_name":"stdout","time":2190.771724233,"data":"lab-level balanced accuracy (6 labs): 0.5941\n"}
+,{"stream_name":"stdout","time":2190.771728122,"data":"share of errors inside the right lab: 0.512\n"}
+,{"stream_name":"stdout","time":2190.771731707,"data":"Most frequent confusions (true -\u003e predicted):\n"}
+,{"stream_name":"stdout","time":2190.771735721,"data":"          gemini-3.8-flash -\u003e gemini-3.7-flash         44\n"}
+,{"stream_name":"stdout","time":2190.77173936,"data":"          gemini-3.7-flash -\u003e gemini-3.8-flash         42\n"}
+,{"stream_name":"stdout","time":2190.77175511,"data":"               gpt-5.6-sol -\u003e qwen3.8-max              39\n"}
+,{"stream_name":"stdout","time":2190.771759101,"data":"           claude-opus-4-8 -\u003e claude-opus-4-6          38\n"}
+,{"stream_name":"stdout","time":2190.771762814,"data":"           claude-sonnet-5 -\u003e claude-opus-4-6          34\n"}
+,{"stream_name":"stdout","time":2190.771766562,"data":"                   glm-5.3 -\u003e claude-opus-5            33\n"}
+,{"stream_name":"stdout","time":2190.771770079,"data":"            claude-fable-5 -\u003e claude-opus-4-6          32\n"}
+,{"stream_name":"stdout","time":2190.77177419,"data":"          gemini-3.6-flash -\u003e gemini-3.1-pro-preview   32\n"}
+,{"stream_name":"stdout","time":2190.771780237,"data":"              gpt-5.6-luna -\u003e qwen3.8-max              30\n"}
+,{"stream_name":"stdout","time":2190.771785707,"data":"          gemini-3.6-flash -\u003e gemini-3.7-flash         29\n"}
+,{"stream_name":"stdout","time":2190.771789759,"data":"             glm-5.3-flash -\u003e glm-5.3                  29\n"}
+,{"stream_name":"stdout","time":2190.771793582,"data":"          gemini-3.8-flash -\u003e gemini-3.6-flash         27\n"}
+,{"stream_name":"stdout","time":2190.7955499,"data":"length     \u003c=80 words: n=1019  balanced acc 0.3039\n"}
+,{"stream_name":"stdout","time":2190.795580975,"data":"length   81-120 words: n= 598  balanced acc 0.3688\n"}
+,{"stream_name":"stdout","time":2190.795586408,"data":"length  121-180 words: n= 619  balanced acc 0.3957\n"}
+,{"stream_name":"stdout","time":2190.795590449,"data":"length     \u003e180 words: n= 463  balanced acc 0.4205\n"}
+,{"stream_name":"stdout","time":2192.162847192,"data":"topic groups: 163 (true prompts: 150), adjusted Rand index vs prompt_id: 0.921, largest group: 36\n"}
+,{"stream_name":"stdout","time":2192.162902732,"data":"blend, argmax                       : 0.366\n"}
+,{"stream_name":"stdout","time":2192.162908762,"data":"blend + assignment, true prompt_id  : 0.4534\n"}
+,{"stream_name":"stdout","time":2192.162912867,"data":"blend + assignment, topic groups    : 0.4412\n"}
+,{"stream_name":"stdout","time":2192.16291682,"data":"TF-IDF only + assignment, topic grps: 0.4356\n"}
+,{"stream_name":"stderr","time":2192.609251862,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":2192.609292629,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":2192.609297272,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":2192.609302285,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609306164,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609310147,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609314065,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609317954,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609322688,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609327032,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609330852,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609335518,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609356256,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609360752,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609364167,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":2192.609368139,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":2192.609371908,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":2192.609375936,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":2192.609379774,"data":"\n"}
+,{"stream_name":"stderr","time":2192.609383494,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":2192.609387694,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":2192.609391997,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":2192.60939597,"data":"\n"}
+,{"stream_name":"stderr","time":2192.609400167,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":2192.609404764,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":2192.609408838,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":2192.609412514,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609416375,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609420338,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609424086,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609427669,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609430828,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609433954,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609439871,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609444701,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609448671,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609452514,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2192.609456426,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":2192.609460156,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":2192.609487405,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":2192.60949242,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":2192.60949646,"data":"\n"}
+,{"stream_name":"stderr","time":2192.609500357,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":2192.609504295,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":2192.609516398,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":2193.015007412,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":2193.015039977,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":2193.015044817,"data":"\n"}
+,{"stream_name":"stderr","time":2193.015048271,"data":"/tmp/ipykernel_22/357577025.py:20: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":2193.0150524,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stdout","time":2266.823067071,"data":"  epoch 0: loss 2.8122 (74s)\n"}
+,{"stream_name":"stdout","time":2340.459674866,"data":"  epoch 1: loss 2.3379 (74s)\n"}
+,{"stream_name":"stdout","time":2413.810003276,"data":"  epoch 2: loss 1.9846 (73s)\n"}
+,{"stream_name":"stdout","time":2487.057728882,"data":"  epoch 3: loss 1.7761 (73s)\n"}
+,{"stream_name":"stdout","time":2560.445546189,"data":"  epoch 4: loss 1.6663 (73s)\n"}
+,{"stream_name":"stdout","time":2718.816952266,"data":"test passages 3 topic groups 3\n"}
+,{"stream_name":"stderr","time":2724.69127668,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2724.691308761,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2724.908991611,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2724.909019303,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2726.215801318,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2726.307460056,"data":"[NbConvertApp] Writing 110666 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2729.210900713,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2729.823527116,"data":"[NbConvertApp] Writing 422169 bytes to __results__.html\n"}
+]

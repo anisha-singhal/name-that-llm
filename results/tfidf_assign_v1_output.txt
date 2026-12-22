@@ -1,0 +1,11 @@
+test passages 3 scoring run: False
+fold 0: tfidf 0.3537
+fold 1: tfidf 0.3259
+fold 2: tfidf 0.3667
+fold 3: tfidf 0.3611
+fold 4: tfidf 0.3428
+topic groups 163 ARI vs prompt_id 0.921
+E7 argmax                     : 0.35
+E7 + assignment, true prompts : 0.4419
+E7 + assignment, topic groups : 0.4367
+test passages 3 topic groups 3
