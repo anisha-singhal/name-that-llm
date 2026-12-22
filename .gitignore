@@ -6,3 +6,4 @@ __pycache__/
 submission.*
 kaggle-kernel/*.json.bak
 .DS_Store
+VIVA_NOTES.md

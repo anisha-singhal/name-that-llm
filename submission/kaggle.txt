@@ -1,4 +1,6 @@
 Kaggle username: anisha1506
 Team name: 24bcs10020
-Kaggle notebook: https://www.kaggle.com/code/anisha1506/name-that-llm-deberta-tfidf-blend (version 4, submitted)
-Earlier notebook (TF-IDF experiments E1-E7): https://www.kaggle.com/code/anisha1506/name-that-llm-tfidf-logreg
+Kaggle notebook (best public score 0.360, version 5): https://www.kaggle.com/code/anisha1506/name-that-llm-deberta-tfidf-blend
+Other notebooks quoted in the report:
+  TF-IDF experiments E1-E7: https://www.kaggle.com/code/anisha1506/name-that-llm-tfidf-logreg
+  TF-IDF + one-model-per-prompt (submission 4): https://www.kaggle.com/code/anisha1506/name-that-llm-tfidf-assign

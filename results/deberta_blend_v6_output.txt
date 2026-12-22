@@ -1,0 +1,107 @@
+/kaggle/input/models/gauripatil2299/deberta-v3-base/transformers/default/1/deberta-v3-base cuda Tesla T4 scoring run: False
+tokens per passage (first 500): max 316 p95 274
+  epoch 0: loss 2.8506 (60s)
+  epoch 1: loss 2.4964 (58s)
+  epoch 2: loss 2.2236 (60s)
+  epoch 3: loss 1.9608 (60s)
+  epoch 4: loss 1.7757 (60s)
+  epoch 5: loss 1.6967 (60s)
+fold 0: tfidf 0.3556  deberta 0.2481  (497s)
+  epoch 0: loss 2.8651 (61s)
+  epoch 1: loss 2.5039 (59s)
+  epoch 2: loss 2.2575 (60s)
+  epoch 3: loss 2.0034 (60s)
+  epoch 4: loss 1.8245 (60s)
+  epoch 5: loss 1.7617 (60s)
+fold 1: tfidf 0.3278  deberta 0.2278  (486s)
+  epoch 0: loss 2.8693 (60s)
+  epoch 1: loss 2.4710 (60s)
+  epoch 2: loss 2.0859 (61s)
+  epoch 3: loss 1.8672 (60s)
+  epoch 4: loss 1.7332 (60s)
+  epoch 5: loss 1.6697 (60s)
+fold 2: tfidf 0.3667  deberta 0.2852  (492s)
+  epoch 0: loss 2.8619 (61s)
+  epoch 1: loss 2.5148 (60s)
+  epoch 2: loss 2.0839 (60s)
+  epoch 3: loss 1.8579 (60s)
+  epoch 4: loss 1.7236 (60s)
+  epoch 5: loss 1.6558 (60s)
+fold 3: tfidf 0.3611  deberta 0.2722  (485s)
+  epoch 0: loss 2.8577 (60s)
+  epoch 1: loss 2.4607 (60s)
+  epoch 2: loss 2.1336 (60s)
+  epoch 3: loss 1.9125 (60s)
+  epoch 4: loss 1.7549 (60s)
+  epoch 5: loss 1.6814 (60s)
+fold 4: tfidf 0.3466  deberta 0.2593  (483s)
+ deberta_weight  cv_balanced_acc
+            0.0           0.3515
+            0.1           0.3563
+            0.2           0.3623
+            0.3           0.3608
+            0.4           0.3641
+            0.5           0.3697
+            0.6           0.3674
+            0.7           0.3593
+            0.8           0.3371
+            0.9           0.3056
+            1.0           0.2586
+chosen DeBERTa weight: 0.5
+blend CV balanced accuracy: 0.3697
+                        precision    recall  f1-score   support
+
+        claude-fable-5      0.255     0.094     0.137       149
+       claude-opus-4-6      0.354     0.653     0.459       150
+       claude-opus-4-8      0.354     0.307     0.329       150
+         claude-opus-5      0.455     0.607     0.520       150
+       claude-sonnet-5      0.331     0.320     0.325       150
+gemini-3.1-pro-preview      0.553     0.767     0.642       150
+      gemini-3.6-flash      0.485     0.440     0.462       150
+      gemini-3.7-flash      0.354     0.380     0.367       150
+      gemini-3.8-flash      0.367     0.367     0.367       150
+               glm-5.3      0.168     0.120     0.140       150
+         glm-5.3-flash      0.245     0.180     0.208       150
+               gpt-5.5      0.358     0.327     0.341       150
+          gpt-5.6-luna      0.316     0.247     0.277       150
+           gpt-5.6-sol      0.217     0.133     0.165       150
+         gpt-5.6-terra      0.354     0.227     0.276       150
+           gpt-6-astra      0.440     0.607     0.510       150
+               kimi-k3      0.402     0.287     0.335       150
+           qwen3.8-max      0.337     0.593     0.430       150
+
+              accuracy                          0.370      2699
+             macro avg      0.352     0.370     0.349      2699
+          weighted avg      0.353     0.370     0.350      2699
+
+lab-level balanced accuracy (6 labs): 0.6013
+share of errors inside the right lab: 0.522
+Most frequent confusions (true -> predicted):
+          gemini-3.7-flash -> gemini-3.8-flash         45
+          gemini-3.8-flash -> gemini-3.7-flash         44
+           claude-opus-4-8 -> claude-opus-4-6          39
+           claude-sonnet-5 -> claude-opus-4-6          39
+                   glm-5.3 -> claude-opus-5            33
+          gemini-3.6-flash -> gemini-3.1-pro-preview   32
+               gpt-5.6-sol -> qwen3.8-max              31
+            claude-fable-5 -> claude-opus-4-6          30
+              gpt-5.6-luna -> qwen3.8-max              30
+                   gpt-5.5 -> qwen3.8-max              29
+          gemini-3.6-flash -> gemini-3.7-flash         28
+             glm-5.3-flash -> glm-5.3                  28
+length     <=80 words: n=1019  balanced acc 0.3146
+length   81-120 words: n= 598  balanced acc 0.3664
+length  121-180 words: n= 619  balanced acc 0.3902
+length     >180 words: n= 463  balanced acc 0.4249
+topic groups: 163 (true prompts: 150), adjusted Rand index vs prompt_id: 0.921, largest group: 36
+blend, argmax                       : 0.3697
+blend + assignment, true prompt_id  : 0.4768
+blend + assignment, topic groups    : 0.4697
+TF-IDF only + assignment, topic grps: 0.4356
+  epoch 0: loss 2.8467 (75s)
+  epoch 1: loss 2.4023 (75s)
+  epoch 2: loss 2.0112 (75s)
+  epoch 3: loss 1.7489 (75s)
+  epoch 4: loss 1.5956 (75s)
+  epoch 5: loss 1.5254 (75s)
+test passages 3 topic groups 3
