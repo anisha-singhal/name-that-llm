@@ -1,0 +1,14 @@
+{
+  "id": "anisha1506/name-that-llm-deberta-tfidf-blend",
+  "title": "Name That LLM DeBERTa TFIDF Blend",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "competition_sources": ["name-that-llm"],
+  "model_sources": ["gauripatil2299/deberta-v3-base/transformers/default/1"],
+  "dataset_sources": [],
+  "kernel_sources": []
+}

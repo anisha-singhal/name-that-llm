@@ -1,0 +1,86 @@
+train (2699, 4) test (3, 2) prompts 150 models 18
+words per passage: {'count': 2699.0, 'mean': 114.7, 'std': 58.3, 'min': 36.0, '25%': 64.0, '50%': 101.0, '75%': 157.0, 'max': 274.0}
+{'experiment': 'E1 word 1-2 gram, lowercase', 'cv_balanced_acc': np.float64(0.2734), 'fold_std': 0.0119, 'seconds': 31}
+{'experiment': 'E2 char_wb 2-5 gram, lowercase', 'cv_balanced_acc': np.float64(0.3067), 'fold_std': 0.0207, 'seconds': 80}
+{'experiment': 'E3 word + char (E1+E2)', 'cv_balanced_acc': np.float64(0.3163), 'fold_std': 0.0168, 'seconds': 100}
+{'experiment': 'E4 E3 + 23 style statistics', 'cv_balanced_acc': np.float64(0.3456), 'fold_std': 0.0134, 'seconds': 228}
+{'experiment': 'E5 cased word+punct, cased char 1-5', 'cv_balanced_acc': np.float64(0.3526), 'fold_std': 0.0147, 'seconds': 140}
+{'experiment': 'E6 E5 + style statistics', 'cv_balanced_acc': np.float64(0.346), 'fold_std': 0.0134, 'seconds': 375}
+{'experiment': 'E7 E6 with C=30 (less regularisation)', 'cv_balanced_acc': np.float64(0.35), 'fold_std': 0.0145, 'seconds': 408}
+                           experiment  cv_balanced_acc  fold_std  seconds
+          E1 word 1-2 gram, lowercase           0.2734    0.0119       31
+       E2 char_wb 2-5 gram, lowercase           0.3067    0.0207       80
+               E3 word + char (E1+E2)           0.3163    0.0168      100
+          E4 E3 + 23 style statistics           0.3456    0.0134      228
+  E5 cased word+punct, cased char 1-5           0.3526    0.0147      140
+             E6 E5 + style statistics           0.3460    0.0134      375
+E7 E6 with C=30 (less regularisation)           0.3500    0.0145      408
+                        precision    recall  f1-score   support
+
+        claude-fable-5      0.210     0.087     0.123       149
+       claude-opus-4-6      0.407     0.527     0.459       150
+       claude-opus-4-8      0.333     0.253     0.288       150
+         claude-opus-5      0.406     0.560     0.471       150
+       claude-sonnet-5      0.339     0.373     0.356       150
+gemini-3.1-pro-preview      0.509     0.753     0.608       150
+      gemini-3.6-flash      0.408     0.387     0.397       150
+      gemini-3.7-flash      0.329     0.380     0.353       150
+      gemini-3.8-flash      0.305     0.313     0.309       150
+               glm-5.3      0.195     0.160     0.176       150
+         glm-5.3-flash      0.213     0.173     0.191       150
+               gpt-5.5      0.331     0.380     0.354       150
+          gpt-5.6-luna      0.295     0.273     0.284       150
+           gpt-5.6-sol      0.211     0.127     0.158       150
+         gpt-5.6-terra      0.304     0.207     0.246       150
+           gpt-6-astra      0.429     0.607     0.503       150
+               kimi-k3      0.315     0.273     0.293       150
+           qwen3.8-max      0.398     0.467     0.429       150
+
+              accuracy                          0.350      2699
+             macro avg      0.330     0.350     0.333      2699
+          weighted avg      0.330     0.350     0.333      2699
+
+lab-level balanced accuracy (6 labs): 0.5662
+share of errors that stay inside the right lab: 0.4926
+Most frequent confusions (true -> predicted, count out of ~150):
+          gemini-3.8-flash -> gemini-3.7-flash         43
+          gemini-3.7-flash -> gemini-3.8-flash         41
+                   glm-5.3 -> claude-opus-5            33
+          gemini-3.6-flash -> gemini-3.1-pro-preview   29
+          gemini-3.6-flash -> gemini-3.7-flash         28
+                   glm-5.3 -> glm-5.3-flash            28
+             glm-5.3-flash -> glm-5.3                  28
+             glm-5.3-flash -> claude-opus-5            27
+             gpt-5.6-terra -> gpt-5.5                  25
+                   kimi-k3 -> gpt-5.5                  25
+               gpt-5.6-sol -> gpt-5.6-luna             24
+            claude-fable-5 -> claude-opus-5            22
+Accuracy by passage length (words):
+              n  balanced_acc
+bin                          
+<=80     1019.0        0.2901
+81-120    598.0        0.3391
+121-180   619.0        0.3714
+>180      463.0        0.4186
+Style statistic means per model (per 1000 chars where noted in code):
+                         words  em_dash  semicolon  colon  curly_dquote  type_token_ratio
+model                                                                                    
+claude-fable-5          112.50     2.14       0.55   1.04          0.00              0.83
+claude-opus-4-6         115.15     1.71       0.18   0.56          0.00              0.83
+claude-opus-4-8         123.59     1.32       0.30   0.76          0.00              0.82
+claude-opus-5           123.44     1.97       0.95   1.29          0.00              0.80
+claude-sonnet-5         120.05     1.80       0.34   0.87          0.00              0.84
+gemini-3.1-pro-preview  119.35     0.00       0.24   0.25          0.00              0.81
+gemini-3.6-flash        111.15     0.00       0.29   0.25          0.00              0.83
+gemini-3.7-flash        117.11     0.01       0.29   0.25          0.00              0.84
+gemini-3.8-flash        100.68     0.00       0.41   0.27          0.04              0.86
+glm-5.3                 110.34     2.36       0.59   1.17          0.00              0.83
+glm-5.3-flash           119.17     2.16       0.83   1.14          0.00              0.82
+gpt-5.5                 110.27     0.28       1.19   1.30          0.21              0.84
+gpt-5.6-luna            115.39     0.73       0.67   1.33          0.18              0.84
+gpt-5.6-sol             118.93     0.51       0.99   1.20          0.27              0.84
+gpt-5.6-terra           113.26     0.57       0.80   1.36          0.12              0.84
+gpt-6-astra             117.77     0.21       0.94   1.18          0.12              0.83
+kimi-k3                 107.37     1.38       1.29   1.52          0.16              0.85
+qwen3.8-max             108.35     0.08       0.58   0.75          0.01              0.85
+

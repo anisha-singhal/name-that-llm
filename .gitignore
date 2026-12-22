@@ -1,0 +1,8 @@
+.venv/
+data/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+submission.*
+kaggle-kernel/*.json.bak
+.DS_Store

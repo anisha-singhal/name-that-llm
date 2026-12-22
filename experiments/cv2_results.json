@@ -1,0 +1,7 @@
+{
+ "baseline_again": 0.3145,
+ "baseline+style": 0.3415,
+ "cased_punct": 0.346,
+ "cased_punct+style": 0.3397,
+ "cased_punct+style_C30": 0.3482
+}

@@ -1,0 +1,109 @@
+[{"stream_name":"stderr","time":4.882766889,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":4.88280108,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":5.570567557,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":5.570596528,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":5.570601537,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":5.570605648,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":6.067260139,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.067284299,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.067287499,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.067289739,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.991885418,"data":"train (2699, 4) test (3, 2) prompts 150 models 18\n"}
+,{"stream_name":"stdout","time":8.991918158,"data":"words per passage: {'count': 2699.0, 'mean': 114.7, 'std': 58.3, 'min': 36.0, '25%': 64.0, '50%': 101.0, '75%': 157.0, 'max': 274.0}\n"}
+,{"stream_name":"stdout","time":40.3974118,"data":"{'experiment': 'E1 word 1-2 gram, lowercase', 'cv_balanced_acc': np.float64(0.2734), 'fold_std': 0.0119, 'seconds': 31}\n"}
+,{"stream_name":"stdout","time":119.968717741,"data":"{'experiment': 'E2 char_wb 2-5 gram, lowercase', 'cv_balanced_acc': np.float64(0.3067), 'fold_std': 0.0207, 'seconds': 80}\n"}
+,{"stream_name":"stdout","time":219.482457088,"data":"{'experiment': 'E3 word + char (E1+E2)', 'cv_balanced_acc': np.float64(0.3163), 'fold_std': 0.0168, 'seconds': 100}\n"}
+,{"stream_name":"stdout","time":447.767611684,"data":"{'experiment': 'E4 E3 + 23 style statistics', 'cv_balanced_acc': np.float64(0.3456), 'fold_std': 0.0134, 'seconds': 228}\n"}
+,{"stream_name":"stdout","time":587.456130122,"data":"{'experiment': 'E5 cased word+punct, cased char 1-5', 'cv_balanced_acc': np.float64(0.3526), 'fold_std': 0.0147, 'seconds': 140}\n"}
+,{"stream_name":"stdout","time":962.427711254,"data":"{'experiment': 'E6 E5 + style statistics', 'cv_balanced_acc': np.float64(0.346), 'fold_std': 0.0134, 'seconds': 375}\n"}
+,{"stream_name":"stdout","time":1370.586972169,"data":"{'experiment': 'E7 E6 with C=30 (less regularisation)', 'cv_balanced_acc': np.float64(0.35), 'fold_std': 0.0145, 'seconds': 408}\n"}
+,{"stream_name":"stdout","time":1370.590556988,"data":"                           experiment  cv_balanced_acc  fold_std  seconds\n"}
+,{"stream_name":"stdout","time":1370.590576708,"data":"          E1 word 1-2 gram, lowercase           0.2734    0.0119       31\n"}
+,{"stream_name":"stdout","time":1370.590582778,"data":"       E2 char_wb 2-5 gram, lowercase           0.3067    0.0207       80\n"}
+,{"stream_name":"stdout","time":1370.590588097,"data":"               E3 word + char (E1+E2)           0.3163    0.0168      100\n"}
+,{"stream_name":"stdout","time":1370.590593057,"data":"          E4 E3 + 23 style statistics           0.3456    0.0134      228\n"}
+,{"stream_name":"stdout","time":1370.590608058,"data":"  E5 cased word+punct, cased char 1-5           0.3526    0.0147      140\n"}
+,{"stream_name":"stdout","time":1370.590611828,"data":"             E6 E5 + style statistics           0.3460    0.0134      375\n"}
+,{"stream_name":"stdout","time":1370.590615588,"data":"E7 E6 with C=30 (less regularisation)           0.3500    0.0145      408\n"}
+,{"stream_name":"stdout","time":1370.628833504,"data":"                        precision    recall  f1-score   support\n"}
+,{"stream_name":"stdout","time":1370.628866944,"data":"\n"}
+,{"stream_name":"stdout","time":1370.628871004,"data":"        claude-fable-5      0.210     0.087     0.123       149\n"}
+,{"stream_name":"stdout","time":1370.628874904,"data":"       claude-opus-4-6      0.407     0.527     0.459       150\n"}
+,{"stream_name":"stdout","time":1370.628878384,"data":"       claude-opus-4-8      0.333     0.253     0.288       150\n"}
+,{"stream_name":"stdout","time":1370.628881664,"data":"         claude-opus-5      0.406     0.560     0.471       150\n"}
+,{"stream_name":"stdout","time":1370.628885264,"data":"       claude-sonnet-5      0.339     0.373     0.356       150\n"}
+,{"stream_name":"stdout","time":1370.628888704,"data":"gemini-3.1-pro-preview      0.509     0.753     0.608       150\n"}
+,{"stream_name":"stdout","time":1370.628892454,"data":"      gemini-3.6-flash      0.408     0.387     0.397       150\n"}
+,{"stream_name":"stdout","time":1370.628896164,"data":"      gemini-3.7-flash      0.329     0.380     0.353       150\n"}
+,{"stream_name":"stdout","time":1370.628899734,"data":"      gemini-3.8-flash      0.305     0.313     0.309       150\n"}
+,{"stream_name":"stdout","time":1370.628902984,"data":"               glm-5.3      0.195     0.160     0.176       150\n"}
+,{"stream_name":"stdout","time":1370.628906464,"data":"         glm-5.3-flash      0.213     0.173     0.191       150\n"}
+,{"stream_name":"stdout","time":1370.628910084,"data":"               gpt-5.5      0.331     0.380     0.354       150\n"}
+,{"stream_name":"stdout","time":1370.628913794,"data":"          gpt-5.6-luna      0.295     0.273     0.284       150\n"}
+,{"stream_name":"stdout","time":1370.628917314,"data":"           gpt-5.6-sol      0.211     0.127     0.158       150\n"}
+,{"stream_name":"stdout","time":1370.628920734,"data":"         gpt-5.6-terra      0.304     0.207     0.246       150\n"}
+,{"stream_name":"stdout","time":1370.628923834,"data":"           gpt-6-astra      0.429     0.607     0.503       150\n"}
+,{"stream_name":"stdout","time":1370.628927254,"data":"               kimi-k3      0.315     0.273     0.293       150\n"}
+,{"stream_name":"stdout","time":1370.628930774,"data":"           qwen3.8-max      0.398     0.467     0.429       150\n"}
+,{"stream_name":"stdout","time":1370.628934304,"data":"\n"}
+,{"stream_name":"stdout","time":1370.628937614,"data":"              accuracy                          0.350      2699\n"}
+,{"stream_name":"stdout","time":1370.628940844,"data":"             macro avg      0.330     0.350     0.333      2699\n"}
+,{"stream_name":"stdout","time":1370.628943934,"data":"          weighted avg      0.330     0.350     0.333      2699\n"}
+,{"stream_name":"stdout","time":1370.628946824,"data":"\n"}
+,{"stream_name":"stdout","time":1370.628949474,"data":"lab-level balanced accuracy (6 labs): 0.5662\n"}
+,{"stream_name":"stdout","time":1370.628952234,"data":"share of errors that stay inside the right lab: 0.4926\n"}
+,{"stream_name":"stdout","time":1370.645257788,"data":"Most frequent confusions (true -\u003e predicted, count out of ~150):\n"}
+,{"stream_name":"stdout","time":1370.645286908,"data":"          gemini-3.8-flash -\u003e gemini-3.7-flash         43\n"}
+,{"stream_name":"stdout","time":1370.645305078,"data":"          gemini-3.7-flash -\u003e gemini-3.8-flash         41\n"}
+,{"stream_name":"stdout","time":1370.645309518,"data":"                   glm-5.3 -\u003e claude-opus-5            33\n"}
+,{"stream_name":"stdout","time":1370.645313418,"data":"          gemini-3.6-flash -\u003e gemini-3.1-pro-preview   29\n"}
+,{"stream_name":"stdout","time":1370.645317308,"data":"          gemini-3.6-flash -\u003e gemini-3.7-flash         28\n"}
+,{"stream_name":"stdout","time":1370.645320728,"data":"                   glm-5.3 -\u003e glm-5.3-flash            28\n"}
+,{"stream_name":"stdout","time":1370.645323608,"data":"             glm-5.3-flash -\u003e glm-5.3                  28\n"}
+,{"stream_name":"stdout","time":1370.645327188,"data":"             glm-5.3-flash -\u003e claude-opus-5            27\n"}
+,{"stream_name":"stdout","time":1370.645330708,"data":"             gpt-5.6-terra -\u003e gpt-5.5                  25\n"}
+,{"stream_name":"stdout","time":1370.645334078,"data":"                   kimi-k3 -\u003e gpt-5.5                  25\n"}
+,{"stream_name":"stdout","time":1370.645337588,"data":"               gpt-5.6-sol -\u003e gpt-5.6-luna             24\n"}
+,{"stream_name":"stdout","time":1370.645341178,"data":"            claude-fable-5 -\u003e claude-opus-5            22\n"}
+,{"stream_name":"stdout","time":1370.702313997,"data":"Accuracy by passage length (words):\n"}
+,{"stream_name":"stdout","time":1370.702341727,"data":"              n  balanced_acc\n"}
+,{"stream_name":"stdout","time":1370.702346487,"data":"bin                          \n"}
+,{"stream_name":"stdout","time":1370.702348957,"data":"\u003c=80     1019.0        0.2901\n"}
+,{"stream_name":"stdout","time":1370.702351327,"data":"81-120    598.0        0.3391\n"}
+,{"stream_name":"stdout","time":1370.702353347,"data":"121-180   619.0        0.3714\n"}
+,{"stream_name":"stdout","time":1370.702355417,"data":"\u003e180      463.0        0.4186\n"}
+,{"stream_name":"stderr","time":1370.703111647,"data":"/tmp/ipykernel_16/1842441526.py:3: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.\n"}
+,{"stream_name":"stderr","time":1370.703125357,"data":"  by_len = pd.DataFrame({'bin': bins, 'y': y, 'p': oof}).groupby('bin', observed=True).apply(\n"}
+,{"stream_name":"stderr","time":1370.703129217,"data":"\n"}
+,{"stream_name":"stderr","time":1370.703132207,"data":"/tmp/ipykernel_16/1842441526.py:3: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.\n"}
+,{"stream_name":"stderr","time":1370.703135917,"data":"  by_len = pd.DataFrame({'bin': bins, 'y': y, 'p': oof}).groupby('bin', observed=True).apply(\n"}
+,{"stream_name":"stdout","time":1371.017944443,"data":"Style statistic means per model (per 1000 chars where noted in code):\n"}
+,{"stream_name":"stdout","time":1371.017974363,"data":"                         words  em_dash  semicolon  colon  curly_dquote  type_token_ratio\n"}
+,{"stream_name":"stdout","time":1371.017978892,"data":"model                                                                                    \n"}
+,{"stream_name":"stdout","time":1371.017982472,"data":"claude-fable-5          112.50     2.14       0.55   1.04          0.00              0.83\n"}
+,{"stream_name":"stdout","time":1371.018000432,"data":"claude-opus-4-6         115.15     1.71       0.18   0.56          0.00              0.83\n"}
+,{"stream_name":"stdout","time":1371.018004742,"data":"claude-opus-4-8         123.59     1.32       0.30   0.76          0.00              0.82\n"}
+,{"stream_name":"stdout","time":1371.018008482,"data":"claude-opus-5           123.44     1.97       0.95   1.29          0.00              0.80\n"}
+,{"stream_name":"stdout","time":1371.018011922,"data":"claude-sonnet-5         120.05     1.80       0.34   0.87          0.00              0.84\n"}
+,{"stream_name":"stdout","time":1371.018015102,"data":"gemini-3.1-pro-preview  119.35     0.00       0.24   0.25          0.00              0.81\n"}
+,{"stream_name":"stdout","time":1371.018018302,"data":"gemini-3.6-flash        111.15     0.00       0.29   0.25          0.00              0.83\n"}
+,{"stream_name":"stdout","time":1371.018021933,"data":"gemini-3.7-flash        117.11     0.01       0.29   0.25          0.00              0.84\n"}
+,{"stream_name":"stdout","time":1371.018025682,"data":"gemini-3.8-flash        100.68     0.00       0.41   0.27          0.04              0.86\n"}
+,{"stream_name":"stdout","time":1371.018029573,"data":"glm-5.3                 110.34     2.36       0.59   1.17          0.00              0.83\n"}
+,{"stream_name":"stdout","time":1371.018033933,"data":"glm-5.3-flash           119.17     2.16       0.83   1.14          0.00              0.82\n"}
+,{"stream_name":"stdout","time":1371.018037582,"data":"gpt-5.5                 110.27     0.28       1.19   1.30          0.21              0.84\n"}
+,{"stream_name":"stdout","time":1371.018041202,"data":"gpt-5.6-luna            115.39     0.73       0.67   1.33          0.18              0.84\n"}
+,{"stream_name":"stdout","time":1371.018044662,"data":"gpt-5.6-sol             118.93     0.51       0.99   1.20          0.27              0.84\n"}
+,{"stream_name":"stdout","time":1371.018048162,"data":"gpt-5.6-terra           113.26     0.57       0.80   1.36          0.12              0.84\n"}
+,{"stream_name":"stdout","time":1371.018051622,"data":"gpt-6-astra             117.77     0.21       0.94   1.18          0.12              0.83\n"}
+,{"stream_name":"stdout","time":1371.018055133,"data":"kimi-k3                 107.37     1.38       1.29   1.52          0.16              0.85\n"}
+,{"stream_name":"stdout","time":1371.018058653,"data":"qwen3.8-max             108.35     0.08       0.58   0.75          0.01              0.85\n"}
+,{"stream_name":"stderr","time":1480.696649687,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1480.696690307,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1480.816356887,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1480.816378887,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1481.497483979,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1481.562657769,"data":"[NbConvertApp] Writing 25348 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1483.909628676,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1484.370639537,"data":"[NbConvertApp] Writing 331344 bytes to __results__.html\n"}
+]
